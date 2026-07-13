@@ -1,4 +1,4 @@
-# 🌪️ Anti-Gravity Disaster — The Worst UI Showcase
+[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://aravind-aariv-worstui.netlify.app)\n\n# 🌪️ Anti-Gravity Disaster — The Worst UI Showcase
 
 [![CI Status](https://github.com/aravindaariv0904-collab/worst-UI/actions/workflows/ci.yml/badge.svg)](https://github.com/aravindaariv0904-collab/worst-UI/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
